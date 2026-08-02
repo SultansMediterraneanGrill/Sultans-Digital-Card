@@ -21,12 +21,12 @@ body{
 }
 
 .hero{
-    position:sticky;
-    top:0;
-    width:100%;
-    height:420px;
-    overflow:hidden;
-    z-index:1;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    z-index: 1;
 }
 
 .hero-image{
@@ -37,13 +37,9 @@ body{
 }
 
 .overlay{
-
-    position:absolute;
-
-    inset:0;
-
-    :rgba(0,0,0,.15);
-
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.35);
 }
 
 .logo{
@@ -399,7 +395,7 @@ h3{
     position:absolute;
     left:20px;
     font-size:24px;
-    color:#d88b2c;
+    color:#E0A12A;
 }
 
 .card div{
