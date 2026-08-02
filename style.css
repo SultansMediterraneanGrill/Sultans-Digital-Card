@@ -42,7 +42,7 @@ body{
 
     inset:0;
 
-    background:rgba(0,0,0,.45);
+    :rgba(0,0,0,.15);
 
 }
 
@@ -239,14 +239,12 @@ h3{
 }
 
 .about{
-
     margin-top:60px;
-
     padding:35px;
-
-    background:#222;
-
+    background:#ffffff;
+    border:1px solid #e7d8c2;
     border-radius:22px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
 
 }
 
@@ -254,7 +252,7 @@ h3{
 
     margin-top:20px;
 
-    color:#ddd;
+    color:#555;
 
     font-size:18px;
 
@@ -279,7 +277,7 @@ h3{
 
 .location p{
 
-    color:#ddd;
+    color:#666;
 
     font-size:18px;
 
