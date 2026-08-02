@@ -78,9 +78,7 @@ body{
 
     object-fit:cover;
     object-position:center 20%;
-    transform: scale(1.25);
-
-    transform-origin:center;
+    
 
     margin-top:-110px;
     position:relative;
