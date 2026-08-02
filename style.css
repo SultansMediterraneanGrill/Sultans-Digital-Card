@@ -71,30 +71,23 @@ body{
 }
 
 .profile{
-
     width:200px;
-
     height:200px;
-
     border-radius:50%;
-
-    border:6px solid #f39600;
+    border:6px solid #d88b2c;
 
     object-fit:cover;
+    object-position:center 20%;
 
-    margin-top: -110px;
-
+    margin-top:-110px;
     position:relative;
-
     z-index:3;
-
     background:#fff;
-
 }
 
 h1{
     font-family:'Asbigan';
-    font-weight:350;
+    font-weight:400;
 
     font-feature-settings:
         "liga" 1,
