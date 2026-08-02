@@ -78,7 +78,7 @@ body{
 
     border-radius:50%;
 
-    border:6px solid #DFA32C;
+    border:6px solid #EDB84A;
 
     object-fit:cover;
 
@@ -109,7 +109,7 @@ h1{
 
 h2{
 
-    color:#DFA32C;
+    color:#EDB84A;
 
     margin-top:8px;
 
@@ -142,7 +142,7 @@ h3{
 
 .buttons a{
 
-    background:#DFA32C;
+    background:#EDB84A;
 
     color:white;
 
@@ -228,7 +228,7 @@ h3{
 
 .gallery::-webkit-scrollbar-thumb{
 
-    background:#DFA32C;
+    background:#EDB84A;
 
     border-radius:20px;
 
@@ -287,7 +287,7 @@ h3{
 
     display:inline-block;
 
-    background:#DFA32C;
+    background:#EDB84A;
 
     color:#fff;
 
@@ -423,7 +423,7 @@ h3{
 
     text-align:center;
 
-    background:#DFA32C;
+    background:#EDB84A;
 
     color:#fff;
 
@@ -466,9 +466,9 @@ h3{
     justify-content:center;
 
     text-decoration:none;
-    color:#DFA32C;
+    color:#EDB84A;
 
-    border:1px solid #DFA32C;
+    border:1px solid #EDB84A;
     border-radius:50%;
 
     font-size:22px;
@@ -478,7 +478,7 @@ h3{
 
 .social-links a:hover{
 
-    background:#DFA32C;
+    background:#EDB84A;
 
     color:#fff;
 
